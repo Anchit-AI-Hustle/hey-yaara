@@ -1,5 +1,4 @@
 import { defineConfig } from "vite";
-import react from "@vitejs/plugin-react-swc";
 import path from "path";
 import { VitePWA } from "vite-plugin-pwa";
 import { apiDev } from "./scripts/vite-api-dev";
@@ -20,7 +19,7 @@ export default defineConfig(({ mode }) => ({
     target: ["es2020", "edge88", "firefox78", "chrome87", "safari14"],
   },
   plugins: [
-    react(),
+
     apiDev(),
     VitePWA({
       registerType: "autoUpdate",
@@ -68,3 +67,4 @@ export default defineConfig(({ mode }) => ({
     dedupe: ["react", "react-dom", "react/jsx-runtime", "react/jsx-dev-runtime", "@tanstack/react-query", "@tanstack/query-core"],
   },
 }));
+
